@@ -37,7 +37,7 @@ def data_loader() -> tuple(list[Point], list[int]):
     point_list: list(Point) = []
     point_values: list[int] = []
 
-    with open("Datas/day6_data.txt.txt") as f:
+    with open("Datas/day6_data.txt") as f:
         locations_datas = f.readlines()
 
     # Class Loader
